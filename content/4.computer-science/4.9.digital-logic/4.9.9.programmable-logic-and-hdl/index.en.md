@@ -524,7 +524,7 @@ Inputs change after the falling clock edge and outputs are checked before the ri
 
 Behavioral simulation is enough to find the vast majority of logic errors. In simulation waveforms, unknown values X are highlighted in red (mostly due to missing reset or multiple drivers), and high impedance Z is drawn as a line midway between the high and low levels (mostly due to missing connections).
 
-There are also problems simulation cannot see: interaction with real peripherals, clock-domain crossings and timing violations. These are debugged with an on-chip logic analyzer: insert an ILA (Integrated Logic Analyzer) IP core into the design, specify the signals to observe and the trigger conditions, re-synthesize and re-implement, download, and observe the waveforms inside the chip in real time in Vivado. It uses block RAM to store the samples, and every change of the observed signals requires a new implementation.
+There are also problems simulation cannot see: interaction with real peripherals, clock-domain crossings and timing violations. These are debugged with an on-chip logic analyzer: insert an *integrated logic analyzer* (ILA) IP core into the design, specify the signals to observe and the trigger conditions, re-synthesize and re-implement, download, and observe the waveforms inside the chip in real time in Vivado. It uses block RAM to store the samples, and every change of the observed signals requires a new implementation.
 
 ## 9.9. The Design Flow
 
