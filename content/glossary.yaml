@@ -3715,6 +3715,71 @@ terms:
   - { zh: 乱序执行, en: out-of-order execution, aliases: [动态调度, dynamic scheduling] }
   - { zh: 重排序缓冲, en: reorder buffer, aliases: [ROB, 重排序缓冲区] }
   - { zh: 寄存器重命名, en: register renaming }
+  - { zh: 多处理器, en: multiprocessor }
+  - { zh: 多核处理器, en: multicore processor, aliases: [多核, multicore, multicore microprocessor] }
+  - { zh: 指令级并行, en: instruction-level parallelism, aliases: [ILP] }
+  - { zh: 数据级并行, en: data-level parallelism, aliases: [DLP] }
+  - { zh: 线程级并行, en: thread-level parallelism }
+  - { zh: 请求级并行, en: request-level parallelism }
+  - { zh: 并行效率, en: parallel efficiency }
+  - { zh: 强扩展, en: strong scaling }
+  - { zh: 弱扩展, en: weak scaling }
+  - { zh: Gustafson 定律, en: "Gustafson's law", aliases: [古斯塔夫森定律] }
+  - { zh: Flynn 分类, en: "Flynn's taxonomy", aliases: [Flynn 分类法] }
+  - { zh: SISD, en: SISD }
+  - { zh: SIMD, en: SIMD, aliases: [单指令流多数据流, single instruction multiple data] }
+  - { zh: MISD, en: MISD }
+  - { zh: MIMD, en: MIMD, aliases: [多指令流多数据流] }
+  - { zh: SPMD, en: SPMD, aliases: [单程序多数据流, single program multiple data] }
+  - { zh: 向量处理器, en: vector processor, aliases: [向量体系结构, vector architecture] }
+  - { zh: 向量寄存器, en: vector register }
+  - { zh: 循环分段, en: strip mining }
+  - { zh: 硬件多线程, en: hardware multithreading }
+  - { zh: 细粒度多线程, en: fine-grained multithreading }
+  - { zh: 粗粒度多线程, en: coarse-grained multithreading }
+  - { zh: 同时多线程, en: simultaneous multithreading, aliases: [超线程, Hyper-Threading] }
+  - { zh: 共享存储多处理器, en: shared memory multiprocessor }
+  - { zh: 一致存储访问, en: uniform memory access, aliases: [UMA] }
+  - { zh: 非一致存储访问, en: nonuniform memory access, aliases: [NUMA, non-uniform memory access] }
+  - { zh: 归约, en: reduction, scope: ["4.10"] }
+  - { zh: 屏障同步, en: barrier synchronization, aliases: [屏障, barrier], scope: ["4"] }
+  - { zh: 存储一致性模型, en: memory consistency model, aliases: [内存一致性模型, 内存模型, memory model] }
+  - { zh: 顺序一致性, en: sequential consistency }
+  - { zh: 全存储定序, en: total store order, aliases: [TSO] }
+  - { zh: RVWMO, en: RVWMO, aliases: [RISC-V weak memory ordering] }
+  - { zh: 原子存储器操作, en: atomic memory operation, aliases: [AMO] }
+  - { zh: 单指令多线程, en: SIMT, aliases: [single instruction multiple threads] }
+  - { zh: 流式多处理器, en: streaming multiprocessor, scope: ["4"] }
+  - { zh: 占用率, en: occupancy, scope: ["4"] }
+  - { zh: 分支发散, en: branch divergence, aliases: [warp divergence, 线程束发散] }
+  - { zh: Tensor Core, en: Tensor Core, aliases: [张量核心, Tensor Cores] }
+  - { zh: 消息传递, en: message passing, scope: ["4"] }
+  - { zh: 仓库级计算机, en: warehouse-scale computer, aliases: [WSC] }
+  - { zh: 电能使用效率, en: power usage effectiveness, aliases: [PUE] }
+  - { zh: 对分带宽, en: bisection bandwidth }
+  - { zh: 领域专用体系结构, en: domain-specific architecture, aliases: [DSA] }
+  - { zh: 脉动阵列, en: systolic array }
+  - { zh: 张量处理单元, en: tensor processing unit, aliases: [TPU] }
+  - { zh: 接口, en: I/O interface, aliases: [I/O 接口, 设备接口, 设备控制器, I/O 控制器], scope: ["4.10"] }
+  - { zh: 串行通信, en: serial communication, aliases: [串行传输, 异步串行通信, asynchronous serial communication] }
+  - { zh: 波特率, en: baud rate }
+  - { zh: 通用异步收发器, en: universal asynchronous receiver-transmitter, aliases: [UART, 串口] }
+  - { zh: 通用串行总线, en: Universal Serial Bus, aliases: [USB] }
+  - { zh: 帧缓冲, en: framebuffer, aliases: [帧缓冲区, 显示存储器, frame buffer] }
+  - { zh: 液晶显示器, en: liquid-crystal display, aliases: [LCD, TFT-LCD] }
+  - { zh: 有机发光二极管, en: organic light-emitting diode, aliases: [OLED] }
+  - { zh: 片上系统, en: system on a chip, aliases: [SoC, 系统级芯片] }
+  - { zh: 监控程序, en: monitor program, aliases: [machine code monitor], scope: ["4.10"] }
+  - { zh: 片上逻辑分析仪, en: integrated logic analyzer, aliases: [ILA, 嵌入式逻辑分析仪] }
+  - { zh: 全双工, en: full duplex }
+  - { zh: 半双工, en: half duplex }
+  - { zh: 单工, en: simplex, scope: ["4"] }
+  - { zh: 过采样, en: oversampling, scope: ["4.10"] }
+  - { zh: 位填充, en: bit stuffing }
+  - { zh: 消抖, en: debouncing, aliases: [去抖] }
+  - { zh: 扫描码, en: scan code }
+  - { zh: 光栅扫描, en: raster scan }
+  - { zh: 薄膜晶体管, en: thin-film transistor, aliases: [TFT] }
 
   # databases and software engineering (4.13–4.14)
   - { zh: 数据库, en: database }

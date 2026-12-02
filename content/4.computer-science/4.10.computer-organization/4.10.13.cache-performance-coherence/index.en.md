@@ -245,7 +245,7 @@ Each core of a multicore processor has a private L1 and L2, so the same block of
 2. After one processor writes $X$, another processor reads $X$; if the two are separated by a sufficiently long time and there is no other write in between, the read returns the written value (writes eventually become visible to other processors).
 3. Writes to the same location are serialized: all processors see the writes to $X$ in the same order.
 
-Coherence concerns only a single location. In what order reads and writes to different locations appear to other cores is a question for the memory consistency model: RISC-V specifies the weak memory ordering RVWMO, and programs constrain ordering with the `fence` instruction and **atomic operations** with acquire/release semantics ([4.11.6](/4.11.6)).
+Coherence concerns only a single location. In what order reads and writes to different locations appear to other cores is a question for the *memory consistency model*: RISC-V specifies the weak memory ordering RVWMO, and programs constrain ordering with the `fence` instruction and **atomic operations** with acquire/release semantics ([4.11.6](/4.11.6)).
 
 The basic way to maintain coherence is that before a core writes a block, the copies of that block in other cores are invalidated (write-invalidate); when other cores later access it, they miss and obtain the data from wherever the latest value is. The other approach is write-update, which broadcasts the new value to all copies; because of its heavy traffic it is rarely used today. The hardware must know which caches hold a copy of a block, and there are two kinds of approach:
 
