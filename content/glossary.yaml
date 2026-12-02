@@ -3341,7 +3341,7 @@ terms:
   - { zh: 数据选择器, en: multiplexer, aliases: [多路选择器, MUX] }
   - { zh: 数值比较器, en: magnitude comparator, aliases: [比较器, comparator], scope: ["4.9", "4.10"] }
   - { zh: 竞争, en: race, scope: ["4.9", "4.10"] }
-  - { zh: 冒险, en: hazard, aliases: [静态冒险, 动态冒险, static hazard, dynamic hazard, glitch, 毛刺], scope: ["4.9", "4.10"] }
+  - { zh: 冒险, en: hazard, aliases: [静态冒险, 动态冒险, static hazard, dynamic hazard, glitch, 毛刺], scope: ["4.9"] }
   - { zh: 半加器, en: half adder }
   - { zh: 全加器, en: full adder }
   - { zh: 串行进位加法器, en: ripple-carry adder, aliases: [行波进位加法器] }
@@ -3582,6 +3582,11 @@ terms:
   - { zh: 回填调度, en: backfill scheduling, aliases: [backfill, 回填] }
   - { zh: 消息传递接口, en: MPI, aliases: [Message Passing Interface] }
   - { zh: 工作流管理系统, en: workflow management system, aliases: [workflow manager, 工作流管理器] }
+  - { zh: 冒险, en: hazard, aliases: [流水线冒险, 流水线冲突, pipeline hazard, hazards], scope: ["4.10"] }
+  - { zh: 指令流水线, en: instruction pipeline, aliases: [流水线, pipelining, 流水线技术, pipeline], scope: ["4.10"] }
+  - { zh: 带宽, en: bandwidth, scope: ["4"] }
+  - { zh: 高速缓存, en: cache, aliases: [缓存, cache memory, Cache, caches], scope: ["4.10", "4.11"] }
+  - { zh: 垃圾回收, en: garbage collection, scope: ["4.10"] }
 
   # databases and software engineering (4.13–4.14)
   - { zh: 数据库, en: database }
@@ -3814,7 +3819,7 @@ terms:
   - { zh: 性能, en: performance, scope: ["4.14"] }
   - { zh: 错误, en: error, scope: ["4.14"] }
   - { zh: 失效, en: failure, scope: ["4.14"] }
-  - { zh: 可用性, en: availability, scope: ["4.14"] }
+  - { zh: 可用性, en: availability, scope: ["4.10", "4.14"] }
   - { zh: 可修改性, en: modifiability }
   - { zh: 容错, en: fault tolerance, aliases: [容错性] }
   - { zh: 三模冗余, en: triple modular redundancy, aliases: [TMR] }

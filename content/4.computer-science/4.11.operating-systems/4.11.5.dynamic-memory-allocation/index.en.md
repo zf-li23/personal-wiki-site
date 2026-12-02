@@ -257,7 +257,7 @@ The last column counts free 4 MiB blocks. A shortage of high-order blocks while 
 
 ### 5.3.3. Slab Allocation
 
-The kernel allocates many small objects of a few fixed types: process descriptors, inodes, network buffers. The *slab allocator* (Bonwick, 1994, for Solaris) keeps a *cache* for each object type, consisting of slabs (one or more pages from the buddy allocator) cut into objects of that type: simple segregated storage with per-CPU free lists, which make the common allocation and free lock-free on the local CPU. Linux's implementation is SLUB (the alternatives SLOB and SLAB were removed in 2023 and 2024); its caches appear under `/sys/kernel/slab`, and `kmalloc` serves general-purpose kernel requests from caches of sizes 8, 16, 32, …, 8192 bytes.
+The kernel allocates many small objects of a few fixed types: process descriptors, inodes, network buffers. The *slab allocator* (Bonwick, 1994, for Solaris) keeps a cache for each object type, consisting of slabs (one or more pages from the buddy allocator) cut into objects of that type: simple segregated storage with per-CPU free lists, which make the common allocation and free lock-free on the local CPU. Linux's implementation is SLUB (the alternatives SLOB and SLAB were removed in 2023 and 2024); its caches appear under `/sys/kernel/slab`, and `kmalloc` serves general-purpose kernel requests from caches of sizes 8, 16, 32, …, 8192 bytes.
 
 ### 5.3.4. Allocators in User Space
 
