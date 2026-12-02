@@ -3674,7 +3674,7 @@ terms:
   - { zh: Wishbone 总线, en: Wishbone bus }
   - { zh: 突发传送, en: burst transfer, aliases: [成组传送, 猝发传输] }
   - { zh: 分离事务, en: split transaction, aliases: [分离式总线, split-transaction bus] }
-  - { zh: PCIe, en: PCI Express, aliases: [PCIe] }
+  - { zh: PCI Express, en: PCI Express, aliases: [PCIe] }
   - { zh: CXL, en: Compute Express Link, aliases: [CXL] }
   - { zh: 独立编址, en: port-mapped I/O, aliases: [I/O 端口映射, isolated I/O] }
   - { zh: 中断方式, en: interrupt-driven I/O, aliases: [程序中断方式, 中断驱动 I/O] }
