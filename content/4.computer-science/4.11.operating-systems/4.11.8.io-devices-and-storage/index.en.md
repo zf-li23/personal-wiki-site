@@ -24,7 +24,7 @@ The protocol has two inefficiencies. The CPU spins in the loops, doing nothing u
 
 **Definition 8.1.1 (Polling)** **Polling** is the method of waiting for a device by repeatedly reading its status register until the device reports that it is ready or done.
 
-There are two ways for the CPU to access device registers. With *port-mapped I/O* (the `in` and `out` instructions of x86) devices have a separate **address space** accessible only to **privileged instructions**. With *memory-mapped I/O*, the registers appear at **physical addresses**, and ordinary loads and stores to those addresses reach the device; memory-mapped I/O is the norm on RISC-V and ARM and for PCI Express devices on x86. In both cases access is restricted to the kernel, so a user program reaches a device only through a system call.
+There are two ways for the CPU to access device registers. With **port-mapped I/O** (the `in` and `out` instructions of x86) devices have a separate **address space** accessible only to **privileged instructions**. With *memory-mapped I/O*, the registers appear at **physical addresses**, and ordinary loads and stores to those addresses reach the device; memory-mapped I/O is the norm on RISC-V and ARM and for PCI Express devices on x86. In both cases access is restricted to the kernel, so a user program reaches a device only through a system call.
 
 ### 8.1.2. Interrupts
 
@@ -75,7 +75,7 @@ brw-rw---- 1 root disk 8, 48 Oct 21 15:05 /dev/sdd
 
 ### 8.2.1. Geometry and Access Time
 
-A hard disk drive (HDD) stores data magnetically on one or more *platters* rotating at a constant speed (5400, 7200, 10000 or 15000 revolutions per minute). Each surface is divided into concentric *tracks*, and each track into *sectors* of 512 bytes or, on modern drives, 4096 bytes. A *disk head* on an *arm* reads and writes one track at a time; the arm moves all heads together. To the OS the disk presents only a linear array of sectors (logical block addresses); the mapping to the geometry is the drive's business, but the drive keeps consecutive addresses physically consecutive, so the costs below are predictable.
+A hard disk drive (HDD) stores data magnetically on one or more *platters* rotating at a constant speed (5400, 7200, 10000 or 15000 revolutions per minute). Each surface is divided into concentric **tracks**, and each track into **sectors** of 512 bytes or, on modern drives, 4096 bytes. A *disk head* on an *arm* reads and writes one track at a time; the arm moves all heads together. To the OS the disk presents only a linear array of sectors (logical block addresses); the mapping to the geometry is the drive's business, but the drive keeps consecutive addresses physically consecutive, so the costs below are predictable.
 
 **Definition 8.2.1 (Seek Time and Rotational Latency)** The time to serve a request on a hard disk is
 

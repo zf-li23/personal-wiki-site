@@ -3587,6 +3587,134 @@ terms:
   - { zh: 带宽, en: bandwidth, scope: ["4"] }
   - { zh: 高速缓存, en: cache, aliases: [缓存, cache memory, Cache, caches], scope: ["4.10", "4.11"] }
   - { zh: 垃圾回收, en: garbage collection, scope: ["4.10"] }
+  - { zh: 向量中断, en: vectored interrupt, aliases: [vectored interrupts] }
+  - { zh: 精确异常, en: precise exception, aliases: [精确中断, precise interrupt, precise exceptions] }
+  - { zh: 特权级, en: privilege level, aliases: [特权模式, privilege mode, privilege levels] }
+  - { zh: 硬件线程, en: hart, aliases: [hardware thread, harts], scope: ["4.10"] }
+  - { zh: 控制状态寄存器, en: control and status register, scope: ["4.10", "4.11"] }
+  - { zh: 异常委托, en: trap delegation, aliases: [中断委托, exception delegation, interrupt delegation] }
+  - { zh: 物理内存保护, en: physical memory protection, aliases: [PMP] }
+  - { zh: 中断控制器, en: interrupt controller, aliases: [可编程中断控制器, programmable interrupt controller] }
+  - { zh: 存储层次, en: memory hierarchy, aliases: [层次存储系统, 存储器层次结构, 存储器层次] }
+  - { zh: 主存储器, en: main memory, aliases: [主存, 内存, primary memory] }
+  - { zh: 随机存取存储器, en: random-access memory, aliases: [随机访问存储器] }
+  - { zh: 非易失性存储器, en: non-volatile memory, aliases: [非易失存储器, NVM] }
+  - { zh: 闪存, en: flash memory, aliases: [NAND 闪存, NAND flash, 闪速存储器] }
+  - { zh: 静态随机存取存储器, en: static random-access memory, aliases: [SRAM, 静态存储器] }
+  - { zh: 动态随机存取存储器, en: dynamic random-access memory, aliases: [DRAM, 动态存储器] }
+  - { zh: 刷新, en: refresh, aliases: [DRAM 刷新, DRAM refresh], scope: ["4.10"] }
+  - { zh: 行缓冲, en: row buffer, aliases: [行缓冲区] }
+  - { zh: 存储体, en: bank, aliases: [DRAM bank, memory bank, banks], scope: ["4.10"] }
+  - { zh: 双列直插内存模块, en: dual in-line memory module, aliases: [DIMM, 内存条] }
+  - { zh: 交叉编址, en: interleaved memory, aliases: [低位交叉编址, 多体交叉存储器, memory interleaving, address interleaving] }
+  - { zh: 同步动态随机存取存储器, en: synchronous DRAM, aliases: [SDRAM, synchronous dynamic random-access memory] }
+  - { zh: 双倍数据率, en: double data rate, aliases: [DDR, DDR SDRAM] }
+  - { zh: 高带宽存储器, en: high bandwidth memory, aliases: [HBM] }
+  - { zh: 缓存块, en: cache block, aliases: [缓存行, Cache 块, Cache 行, cache line], scope: ["4.10", "4.11"] }
+  - { zh: 命中率, en: hit rate, aliases: [hit ratio], scope: ["4"] }
+  - { zh: 缺失率, en: miss rate, aliases: [未命中率], scope: ["4"] }
+  - { zh: 命中时间, en: hit time, scope: ["4"] }
+  - { zh: 缺失代价, en: miss penalty, aliases: [缺失损失, 失效开销], scope: ["4"] }
+  - { zh: 平均访存时间, en: average memory access time, aliases: [AMAT] }
+  - { zh: 直接映射, en: direct mapping, aliases: [直接映射 Cache, direct-mapped cache] }
+  - { zh: 全相联映射, en: fully associative mapping, aliases: [全相联, 全相联 Cache, fully associative cache] }
+  - { zh: 组相联映射, en: set-associative mapping, aliases: [组相联, 组相联 Cache, set-associative cache] }
+  - { zh: 标记, en: tag, aliases: [Cache 标记, cache tag], scope: ["4.10"] }
+  - { zh: 有效位, en: valid bit }
+  - { zh: 内容寻址存储器, en: content-addressable memory, aliases: [相联存储器] }
+  - { zh: 写直达, en: write-through, aliases: [写直达法, 全写法, 写穿透] }
+  - { zh: 写回法, en: write-back, aliases: [写回策略, 拖后写, write-back policy, copy-back], scope: ["4.10", "4.11"] }
+  - { zh: 脏位, en: dirty bit, aliases: [修改位, modified bit] }
+  - { zh: 写缓冲, en: write buffer, aliases: [写缓冲器] }
+  - { zh: 写分配, en: write allocate, aliases: [write-allocate] }
+  - { zh: 不写分配, en: no-write allocate, aliases: [非写分配, write-no-allocate, write around] }
+  - { zh: 3C 模型, en: three Cs model, aliases: [3C model] }
+  - { zh: 强制缺失, en: compulsory miss, aliases: [冷启动缺失, 必然缺失, cold miss, compulsory misses] }
+  - { zh: 容量缺失, en: capacity miss, aliases: [capacity misses] }
+  - { zh: 冲突缺失, en: conflict miss, aliases: [conflict misses] }
+  - { zh: 一致性缺失, en: coherence miss, aliases: [coherence misses] }
+  - { zh: 缓存预取, en: cache prefetching, aliases: [硬件预取, hardware prefetching] }
+  - { zh: 伪 LRU, en: pseudo-LRU, aliases: [PLRU, 树形伪 LRU, tree pseudo-LRU] }
+  - { zh: 多级缓存, en: multilevel cache, aliases: [多级 Cache, 多级高速缓存] }
+  - { zh: 局部缺失率, en: local miss rate }
+  - { zh: 全局缺失率, en: global miss rate }
+  - { zh: 循环分块, en: loop tiling, aliases: [cache blocking, 循环分片] }
+  - { zh: 缓存一致性, en: cache coherence, aliases: [Cache 一致性, coherence protocol, 一致性协议] }
+  - { zh: 监听协议, en: snooping protocol, aliases: [总线监听, snoopy protocol, bus snooping] }
+  - { zh: 目录协议, en: directory-based coherence, aliases: [基于目录的一致性, directory protocol] }
+  - { zh: MESI 协议, en: MESI protocol, aliases: [MESI] }
+  - { zh: 伪共享, en: false sharing }
+  - { zh: 页表基址寄存器, en: page table base register, aliases: [PTBR] }
+  - { zh: 虚拟索引物理标记, en: virtually indexed physically tagged, aliases: [VIPT, "virtually indexed, physically tagged"] }
+  - { zh: TLB 覆盖范围, en: TLB reach }
+  - { zh: 页表遍历, en: page table walk, aliases: [页表漫游, page walk, 页表遍历器, page table walker] }
+  - { zh: 段页式存储管理, en: paged segmentation, aliases: [段页式, segmented paging] }
+  - { zh: 磁记录方式, en: magnetic recording code, aliases: [记录方式] }
+  - { zh: 硬盘, en: hard disk drive, aliases: [HDD, 硬磁盘] }
+  - { zh: 磁道, en: track, aliases: [tracks], scope: ["4.10", "4.11"] }
+  - { zh: 扇区, en: sector, aliases: [sectors], scope: ["4.10", "4.11"] }
+  - { zh: 柱面, en: cylinder, scope: ["4.10", "4.11"] }
+  - { zh: 叠瓦式磁记录, en: shingled magnetic recording }
+  - { zh: 热辅助磁记录, en: heat-assisted magnetic recording, aliases: [HAMR] }
+  - { zh: 平均无故障时间, en: mean time to failure, aliases: [MTTF, 平均失效前时间] }
+  - { zh: 平均修复时间, en: mean time to repair, aliases: [MTTR] }
+  - { zh: 年故障率, en: annual failure rate, aliases: [AFR] }
+  - { zh: 固态盘, en: solid-state drive, aliases: [固态硬盘, SSD] }
+  - { zh: 浮栅晶体管, en: floating-gate transistor, aliases: [浮栅, floating gate] }
+  - { zh: 多级单元, en: multi-level cell, aliases: [MLC] }
+  - { zh: NVMe, en: NVMe, aliases: [NVM Express] }
+  - { zh: 总线, en: bus, aliases: [buses, 系统总线, system bus], scope: ["4"] }
+  - { zh: 总线主设备, en: bus master, aliases: [主设备], scope: ["4.10"] }
+  - { zh: 总线从设备, en: bus slave, aliases: [从设备], scope: ["4.10"] }
+  - { zh: 总线事务, en: bus transaction }
+  - { zh: 总线仲裁, en: bus arbitration, aliases: [仲裁], scope: ["4.10"] }
+  - { zh: 同步总线, en: synchronous bus }
+  - { zh: 异步总线, en: asynchronous bus }
+  - { zh: 握手协议, en: handshaking protocol, aliases: [握手, handshake], scope: ["4.9", "4.10"] }
+  - { zh: Wishbone 总线, en: Wishbone bus }
+  - { zh: 突发传送, en: burst transfer, aliases: [成组传送, 猝发传输] }
+  - { zh: 分离事务, en: split transaction, aliases: [分离式总线, split-transaction bus] }
+  - { zh: PCIe, en: PCI Express, aliases: [PCIe] }
+  - { zh: CXL, en: Compute Express Link, aliases: [CXL] }
+  - { zh: 独立编址, en: port-mapped I/O, aliases: [I/O 端口映射, isolated I/O] }
+  - { zh: 中断方式, en: interrupt-driven I/O, aliases: [程序中断方式, 中断驱动 I/O] }
+  - { zh: 中断屏蔽, en: interrupt masking, aliases: [屏蔽字, interrupt mask] }
+  - { zh: 中断嵌套, en: nested interrupt, aliases: [多重中断, nested interrupts] }
+  - { zh: 周期挪用, en: cycle stealing, aliases: [周期窃取] }
+  - { zh: 通道, en: I/O channel, aliases: [I/O 通道, channel I/O], scope: ["4.10"] }
+  - { zh: 外围处理机, en: peripheral processor, aliases: [I/O 处理机, I/O processor] }
+  - { zh: 多周期处理器, en: multicycle processor, aliases: [多周期 CPU] }
+  - { zh: 指令寄存器, en: instruction register, aliases: [IR] }
+  - { zh: 硬连线控制器, en: hardwired control unit, aliases: [硬布线控制器, 组合逻辑控制器, hardwired control] }
+  - { zh: 微操作, en: micro-operation, aliases: [micro-operations] }
+  - { zh: 微指令, en: microinstruction, aliases: [microinstructions] }
+  - { zh: 微程序, en: microprogram, aliases: [微码, microcode] }
+  - { zh: 微程序控制器, en: microprogrammed control unit, aliases: [微程序控制, microprogrammed control] }
+  - { zh: 控制存储器, en: control store, aliases: [控存, control memory] }
+  - { zh: 流水段, en: pipeline stage, aliases: [流水级, pipeline stages] }
+  - { zh: 时空图, en: space-time diagram, aliases: [流水线时空图], scope: ["4.10"] }
+  - { zh: 加速比, en: speedup, scope: ["4"] }
+  - { zh: 流水线寄存器, en: pipeline register, aliases: [段间寄存器, pipeline registers] }
+  - { zh: 结构冒险, en: structural hazard, aliases: [结构冲突, 资源冲突, structural hazards] }
+  - { zh: 数据冒险, en: data hazard, aliases: [数据冲突, data hazards] }
+  - { zh: 控制冒险, en: control hazard, aliases: [控制冲突, 分支冒险, branch hazard, control hazards] }
+  - { zh: 写后读, en: read after write, aliases: [RAW, 写后读冒险] }
+  - { zh: 读后写, en: write after read, aliases: [WAR, 读后写冒险, antidependence] }
+  - { zh: 写后写, en: write after write, aliases: [WAW, 写后写冒险, output dependence] }
+  - { zh: 旁路, en: forwarding, aliases: [转发, 数据旁路, bypassing], scope: ["4.10"] }
+  - { zh: 装入-使用冒险, en: load-use hazard, aliases: [装入使用冲突, load-use data hazard] }
+  - { zh: 流水线停顿, en: pipeline stall, aliases: [停顿, stall, stalls], scope: ["4.10"] }
+  - { zh: 气泡, en: bubble, aliases: [pipeline bubble, bubbles], scope: ["4.10"] }
+  - { zh: 冲刷, en: flush, aliases: [流水线冲刷, pipeline flush], scope: ["4.10"] }
+  - { zh: 延迟分支, en: delayed branch, aliases: [延迟转移, 分支延迟槽, branch delay slot] }
+  - { zh: 分支预测, en: branch prediction, aliases: [静态分支预测, 动态分支预测, static branch prediction, dynamic branch prediction] }
+  - { zh: 分支历史表, en: branch history table, aliases: [BHT, 分支预测缓冲, branch prediction buffer] }
+  - { zh: 2 位饱和计数器, en: two-bit saturating counter, aliases: [2 位预测器, two-bit predictor] }
+  - { zh: 分支目标缓冲器, en: branch target buffer, aliases: [BTB] }
+  - { zh: 超标量, en: superscalar, aliases: [超标量处理器, superscalar processor] }
+  - { zh: 乱序执行, en: out-of-order execution, aliases: [动态调度, dynamic scheduling] }
+  - { zh: 重排序缓冲, en: reorder buffer, aliases: [ROB, 重排序缓冲区] }
+  - { zh: 寄存器重命名, en: register renaming }
 
   # databases and software engineering (4.13–4.14)
   - { zh: 数据库, en: database }
