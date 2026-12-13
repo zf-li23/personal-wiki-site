@@ -1891,7 +1891,7 @@ terms:
   - { zh: 潜在尺度缩减因子, en: potential scale reduction factor, aliases: [R-hat, Gelman–Rubin statistic, Gelman–Rubin diagnostic] }
   - { zh: 积分自相关时间, en: integrated autocorrelation time }
   - { zh: Monte Carlo 标准误, en: Monte Carlo standard error, aliases: [MCSE] }
-  - { zh: 首次返回时间, en: first return time, aliases: [return time] }
+  - { zh: 首次返回时间, en: first return time }
   - { zh: 遍历定理, en: ergodic theorem, scope: ["3"] }
   - { zh: 几何遍历, en: geometric ergodicity, aliases: [geometrically ergodic, 几何遍历性] }
   - { zh: Geweke 诊断, en: Geweke diagnostic, aliases: [Geweke 检验, "Geweke's test"] }
