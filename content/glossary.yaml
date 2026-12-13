@@ -1898,6 +1898,12 @@ terms:
   - { zh: Markov 链中心极限定理, en: Markov chain central limit theorem, aliases: [Markov chain CLT] }
   - { zh: 一阶自回归过程, en: first-order autoregressive process, aliases: [AR(1) process, AR(1) 过程] }
   - { zh: 基于模拟的校准, en: simulation-based calibration, aliases: [SBC] }
+  - { zh: Zellner g 先验, en: "Zellner's g-prior", aliases: [g 先验, g-prior, Zellner g-prior] }
+  - { zh: 贝叶斯 Lasso, en: Bayesian lasso, aliases: [Bayesian Lasso] }
+  - { zh: 马蹄先验, en: horseshoe prior }
+  - { zh: 尖峰–平板先验, en: spike-and-slab prior, aliases: [尖板先验, spike and slab prior] }
+  - { zh: 信息悖论, en: information paradox, scope: ["3"] }
+  - { zh: 逆 Gauss 分布, en: inverse Gaussian distribution, aliases: [逆高斯分布, Wald 分布, Wald distribution] }
 
   # design and analysis of experiments (3.8)
   - { zh: 设计实验, en: designed experiment, aliases: [实验设计, 试验设计, design of experiments, DOE, experimental design] }
