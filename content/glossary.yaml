@@ -6532,6 +6532,7 @@ terms:
   - { zh: α-氢, en: alpha hydrogen, aliases: [α 氢], scope: ["6"] }
 
   # chemistry: chemical biology (6.6)
+  - { zh: 驻留时间, en: residence time, scope: ["6"] }
   - { zh: 化学遗传学, en: chemical genetics, scope: ["6"] }
   - { zh: 化学生物学, en: chemical biology }
   - { zh: 生物偶联, en: bioconjugation, aliases: [bioconjugate chemistry] }
@@ -6601,6 +6602,31 @@ terms:
   - { zh: 人工金属酶, en: artificial metalloenzyme, aliases: [人工金属蛋白酶] }
   - { zh: 基因线路, en: genetic circuit, aliases: [基因回路, gene circuit] }
   - { zh: 最小基因组, en: minimal genome }
+  - { zh: 化学空间, en: chemical space }
+  - { zh: 组合化学, en: combinatorial chemistry }
+  - { zh: 分裂–混合合成, en: split-and-pool synthesis, aliases: [split-mix synthesis, 拆分–混合合成] }
+  - { zh: 一珠一化合物, en: one-bead-one-compound, aliases: [OBOC] }
+  - { zh: DNA 编码化合物库, en: DNA-encoded library, aliases: [DEL] }
+  - { zh: 导向多样性合成, en: diversity-oriented synthesis, aliases: [DOS, 多样性导向合成] }
+  - { zh: 生物学导向合成, en: biology-oriented synthesis, aliases: [BIOS] }
+  - { zh: 天然产物, en: natural product, aliases: [natural products] }
+  - { zh: 聚酮合酶, en: polyketide synthase, aliases: [PKS] }
+  - { zh: 非核糖体肽合成酶, en: nonribosomal peptide synthetase, aliases: [NRPS] }
+  - { zh: 共价抑制剂, en: covalent inhibitor }
+  - { zh: 基于片段的药物发现, en: fragment-based drug discovery, aliases: [FBDD] }
+  - { zh: 配体效率, en: ligand efficiency, aliases: [LE] }
+  - { zh: 构效关系, en: structure–activity relationship }
+  - { zh: ADME, en: ADME }
+  - { zh: 生物电子等排体, en: bioisostere, aliases: [bioisosteres] }
+  - { zh: 蛋白质–蛋白质相互作用, en: protein–protein interaction, aliases: [PPI] }
+  - { zh: 热点残基, en: hot spot, scope: ["6.6"] }
+  - { zh: 大环肽, en: macrocyclic peptide }
+  - { zh: 订书肽, en: stapled peptide }
+  - { zh: 拟肽, en: peptidomimetic }
+  - { zh: 类肽, en: peptoid }
+  - { zh: 展示技术, en: display technology }
+  - { zh: 核糖体展示, en: ribosome display }
+  - { zh: mRNA 展示, en: mRNA display }
   # biology: biochemistry and molecular biology (7.1–7.2); homonyms of terms in other disciplines are scoped to 7
   - { zh: 复制, en: replication, aliases: [DNA 复制, DNA replication], scope: ["7"] }
   - { zh: 转录, en: transcription, scope: ["7"] }
