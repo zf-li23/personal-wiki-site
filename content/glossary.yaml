@@ -3127,6 +3127,24 @@ terms:
   - { zh: 全双工语音模型, en: full-duplex speech model }
   - { zh: 世界模型, en: world model, aliases: [world models] }
   - { zh: 视觉–语言–动作模型, en: vision–language–action model, aliases: [VLA, vision-language-action model] }
+  - { zh: 稀疏自编码器, en: sparse autoencoder, aliases: [sparse autoencoders, SAE] }
+  - { zh: 去噪自编码器, en: denoising autoencoder, aliases: [denoising autoencoders, DAE] }
+  - { zh: 条件变分自编码器, en: conditional variational autoencoder, aliases: [CVAE, 条件 VAE] }
+  - { zh: 生成对抗网络, en: generative adversarial network, aliases: [GAN, GANs, generative adversarial networks, 对抗生成网络] }
+  - { zh: Jensen–Shannon 散度, en: Jensen–Shannon divergence, aliases: [JS 散度, JS divergence, Jensen-Shannon divergence] }
+  - { zh: Wasserstein 距离, en: Wasserstein distance, aliases: [推土机距离, "earth mover's distance", Wasserstein-1 distance] }
+  - { zh: Wasserstein GAN, en: Wasserstein GAN, aliases: [WGAN] }
+  - { zh: 条件生成对抗网络, en: conditional GAN, aliases: [条件 GAN, cGAN, conditional generative adversarial network] }
+  - { zh: CycleGAN, en: CycleGAN }
+  - { zh: 扩散模型, en: diffusion model, aliases: [diffusion models, DDPM, 去噪扩散概率模型, denoising diffusion probabilistic model] }
+  - { zh: 无分类器引导, en: classifier-free guidance }
+  - { zh: 流匹配, en: flow matching, aliases: [rectified flow, 整流流] }
+  - { zh: 模式崩溃, en: mode collapse, aliases: [模式坍塌] }
+  - { zh: 后验坍塌, en: posterior collapse, aliases: [后验崩溃, KL vanishing] }
+  - { zh: Fréchet Inception 距离, en: Fréchet inception distance }
+  - { zh: 去噪分数匹配, en: denoising score matching }
+  - { zh: 潜在扩散模型, en: latent diffusion, aliases: [latent diffusion model, LDM, 隐空间扩散] }
+  - { zh: U-Net, en: U-Net }
 
   # computation theory and systems (4.8–4.11)
   - { zh: 字母表, en: alphabet, scope: ["4.8"] }
@@ -12435,7 +12453,7 @@ terms:
   - { zh: 证据累积, en: evidence accumulation }
   - { zh: 前景理论, en: prospect theory }
   - { zh: 决策置信度, en: decision confidence }
-  - { zh: 生成模型, en: generative model, aliases: [generative models], scope: ["7.16"] }
+  - { zh: 生成模型, en: generative model, aliases: [generative models], scope: ["4", "7.16"] }
   - { zh: 识别模型, en: recognition model }
   - { zh: Helmholtz 机, en: Helmholtz machine }
   - { zh: 醒–睡算法, en: wake–sleep algorithm, aliases: [wake-sleep algorithm] }
