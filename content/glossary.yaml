@@ -6594,6 +6594,13 @@ terms:
   - { zh: 赖氨酸甲基转移酶, en: lysine methyltransferase }
   - { zh: 组蛋白去甲基化酶, en: histone demethylase }
   - { zh: 甲基赖氨酸类似物, en: methyllysine analog, aliases: [methyllysine analogs] }
+  - { zh: 抗体偶联药物, en: antibody–drug conjugate, aliases: [ADC, antibody-drug conjugate] }
+  - { zh: 自毁式连接子, en: self-immolative linker, aliases: [自消除连接子] }
+  - { zh: 药物抗体比, en: drug-to-antibody ratio, aliases: [DAR] }
+  - { zh: 生物催化, en: biocatalysis }
+  - { zh: 人工金属酶, en: artificial metalloenzyme, aliases: [人工金属蛋白酶] }
+  - { zh: 基因线路, en: genetic circuit, aliases: [基因回路, gene circuit] }
+  - { zh: 最小基因组, en: minimal genome }
   # biology: biochemistry and molecular biology (7.1–7.2); homonyms of terms in other disciplines are scoped to 7
   - { zh: 复制, en: replication, aliases: [DNA 复制, DNA replication], scope: ["7"] }
   - { zh: 转录, en: transcription, scope: ["7"] }
