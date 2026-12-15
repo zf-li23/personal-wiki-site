@@ -6531,6 +6531,69 @@ terms:
   - { zh: α 碳, en: alpha carbon, aliases: [α-碳, α carbon], scope: ["6", "7"] }
   - { zh: α-氢, en: alpha hydrogen, aliases: [α 氢], scope: ["6"] }
 
+  # chemistry: chemical biology (6.6)
+  - { zh: 化学遗传学, en: chemical genetics, scope: ["6"] }
+  - { zh: 化学生物学, en: chemical biology }
+  - { zh: 生物偶联, en: bioconjugation, aliases: [bioconjugate chemistry] }
+  - { zh: 化学报告基团, en: chemical reporter, aliases: [bioorthogonal chemical reporter] }
+  - { zh: 点击化学, en: click chemistry }
+  - { zh: 应变促进的叠氮–炔环加成, en: strain-promoted azide–alkyne cycloaddition, aliases: [SPAAC] }
+  - { zh: 代谢标记, en: metabolic labeling, aliases: [metabolic labelling] }
+  - { zh: 生物正交裂解, en: bioorthogonal cleavage, aliases: [click-to-release] }
+  - { zh: 内含肽, en: intein, aliases: [inteins] }
+  - { zh: 表达蛋白连接, en: expressed protein ligation, aliases: [EPL] }
+  - { zh: 遗传密码扩展, en: genetic code expansion }
+  - { zh: 正交氨酰-tRNA 合成酶, en: orthogonal aminoacyl-tRNA synthetase, aliases: [orthogonal synthetase/tRNA pair] }
+  - { zh: 自标记蛋白标签, en: self-labeling protein tag, aliases: [SNAP-tag, HaloTag] }
+  - { zh: SHAPE, en: SHAPE, aliases: [selective 2′-hydroxyl acylation analyzed by primer extension] }
+  - { zh: 代谢性 RNA 标记, en: metabolic RNA labeling }
+  - { zh: 同位素编码亲和标签, en: isotope-coded affinity tag, aliases: [ICAT] }
+  - { zh: 可裂解连接子, en: cleavable linker, aliases: [cleavable linkers] }
+  - { zh: 化学蛋白质组学, en: chemoproteomics }
+  - { zh: 热蛋白质组分析, en: thermal proteome profiling }
+  - { zh: 基于活性的蛋白质谱分析, en: activity-based protein profiling, aliases: [ABPP] }
+  - { zh: 螺环化, en: spirocyclization }
+  - { zh: 荧光原探针, en: fluorogenic probe, aliases: [fluorogenic probes] }
+  - { zh: 反应型探针, en: reaction-based probe, aliases: [reaction-based probes] }
+  - { zh: 受激 Raman 散射, en: stimulated Raman scattering }
+  - { zh: 造影剂, en: contrast agent, aliases: [contrast agents] }
+  - { zh: 放射性示踪剂, en: radiotracer, aliases: [radiotracers] }
+  - { zh: 正电子发射断层成像, en: positron emission tomography, aliases: [PET] }
+  - { zh: 表型筛选, en: phenotypic screen, aliases: [phenotypic screening] }
+  - { zh: 正向化学遗传学, en: forward chemical genetics }
+  - { zh: 反向化学遗传学, en: reverse chemical genetics }
+  - { zh: 类似物敏感激酶, en: analog-sensitive kinase, aliases: [as-kinase, ASKA] }
+  - { zh: 化学诱导二聚, en: chemically induced dimerization }
+  - { zh: Z′ 因子, en: Z′ factor, aliases: [Z-prime factor, Z′-factor, "Z' factor"] }
+  - { zh: 配体门控 Cas9, en: ligand-gated Cas9 }
+  - { zh: 光药理学, en: photopharmacology }
+  - { zh: 降甲基化药物, en: hypomethylating agent, aliases: [去甲基化药物] }
+  - { zh: 亚硫酸氢盐测序, en: bisulfite sequencing, aliases: [bisulfite-seq] }
+  - { zh: 反义寡核苷酸, en: antisense oligonucleotide, aliases: [ASO] }
+  - { zh: 锁核酸, en: locked nucleic acid }
+  - { zh: 肽核酸, en: peptide nucleic acid, aliases: [PNA] }
+  - { zh: DNA 结合聚酰胺, en: DNA-binding polyamide, aliases: [pyrrole–imidazole polyamide, polyamide DNA binder] }
+  - { zh: 磷酸模拟物, en: phosphomimetic }
+  - { zh: 磷酸肽富集, en: phosphopeptide enrichment }
+  - { zh: 共价激酶抑制剂, en: covalent kinase inhibitor }
+  - { zh: 蛋白质脂化, en: protein lipidation, aliases: [脂质化修饰, 蛋白质脂质修饰] }
+  - { zh: 写入器–擦除器–读取器, en: writer–eraser–reader, aliases: [writer-eraser-reader] }
+  - { zh: 糖型, en: glycoform, aliases: [glycoforms] }
+  - { zh: 糖合成酶, en: glycosynthase }
+  - { zh: 化学酶法合成, en: chemoenzymatic synthesis }
+  - { zh: 糖工程, en: glycoengineering }
+  - { zh: 代谢寡糖工程, en: metabolic oligosaccharide engineering }
+  - { zh: 新糖缀合物, en: neoglycoconjugate }
+  - { zh: E3 泛素连接酶, en: E3 ubiquitin ligase, aliases: [E3 ligase, E3 连接酶] }
+  - { zh: 去泛素化酶, en: deubiquitinase, aliases: [DUB, DUBs] }
+  - { zh: 蛋白酶体抑制剂, en: proteasome inhibitor }
+  - { zh: 靶向蛋白降解嵌合体, en: proteolysis-targeting chimera, aliases: [PROTAC, PROTACs] }
+  - { zh: 钩子效应, en: hook effect }
+  - { zh: 分子胶, en: molecular glue, aliases: [molecular glues] }
+  - { zh: 沉默调节蛋白, en: sirtuin, aliases: [sirtuins] }
+  - { zh: 赖氨酸甲基转移酶, en: lysine methyltransferase }
+  - { zh: 组蛋白去甲基化酶, en: histone demethylase }
+  - { zh: 甲基赖氨酸类似物, en: methyllysine analog, aliases: [methyllysine analogs] }
   # biology: biochemistry and molecular biology (7.1–7.2); homonyms of terms in other disciplines are scoped to 7
   - { zh: 复制, en: replication, aliases: [DNA 复制, DNA replication], scope: ["7"] }
   - { zh: 转录, en: transcription, scope: ["7"] }
@@ -12378,7 +12441,7 @@ terms:
   - { zh: 连接组, en: connectome }
   - { zh: 钙成像, en: calcium imaging }
   - { zh: 血流动力学响应函数, en: hemodynamic response function, aliases: [HRF] }
-  - { zh: 化学遗传学, en: chemogenetics }
+  - { zh: 化学遗传学, en: chemogenetics, scope: ["7.16"] }
   - { zh: 锋电位分选, en: spike sorting }
   - { zh: GHK 电流方程, en: GHK current, aliases: [Goldman–Hodgkin–Katz current] }
   - { zh: Goldman 整流, en: Goldman rectification }
