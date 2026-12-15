@@ -3115,6 +3115,18 @@ terms:
   - { zh: Mamba, en: Mamba }
   - { zh: 预热-稳定-衰减调度, en: warmup-stable-decay, aliases: [WSD 调度, WSD schedule] }
   - { zh: 困惑度, en: perplexity, scope: ["4.5", "4.6", "4.7"] }
+  - { zh: 对比语言–图像预训练, en: contrastive language–image pre-training, aliases: [contrastive language-image pre-training] }
+  - { zh: 零样本迁移, en: zero-shot transfer }
+  - { zh: 多模态大语言模型, en: multimodal large language model, aliases: [MLLM, 多模态大模型] }
+  - { zh: Q-Former, en: Q-Former, aliases: [Querying Transformer] }
+  - { zh: 视觉指令微调, en: visual instruction tuning }
+  - { zh: 多模态旋转位置编码, en: multimodal rotary position embedding, aliases: [M-RoPE] }
+  - { zh: 早期融合, en: early fusion, scope: ["4"] }
+  - { zh: 神经音频编解码器, en: neural audio codec, aliases: [neural audio codecs] }
+  - { zh: 残差向量量化, en: residual vector quantization, aliases: [RVQ] }
+  - { zh: 全双工语音模型, en: full-duplex speech model }
+  - { zh: 世界模型, en: world model, aliases: [world models] }
+  - { zh: 视觉–语言–动作模型, en: vision–language–action model, aliases: [VLA, vision-language-action model] }
 
   # computation theory and systems (4.8–4.11)
   - { zh: 字母表, en: alphabet, scope: ["4.8"] }
@@ -4006,6 +4018,7 @@ terms:
   - { zh: 业务需求, en: business requirement }
   - { zh: 用户需求, en: user requirement }
   - { zh: 业务规则, en: business rule }
+  - { zh: 连接器, en: connector, scope: ["4.7"] }
   - { zh: 系统需求, en: system requirement }
   - { zh: 外部接口需求, en: external interface requirement }
   - { zh: 约束, en: constraint, scope: ["4.14"] }
