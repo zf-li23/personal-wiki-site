@@ -1904,6 +1904,21 @@ terms:
   - { zh: 尖峰–平板先验, en: spike-and-slab prior, aliases: [尖板先验, spike and slab prior] }
   - { zh: 信息悖论, en: information paradox, scope: ["3"] }
   - { zh: 逆 Gauss 分布, en: inverse Gaussian distribution, aliases: [逆高斯分布, Wald 分布, Wald distribution] }
+  - { zh: 切片抽样, en: slice sampling, aliases: [slice sampler, 切片采样] }
+  - { zh: 辅助变量方法, en: auxiliary-variable method, aliases: [auxiliary-variable methods] }
+  - { zh: 哈密顿蒙特卡洛, en: Hamiltonian Monte Carlo, aliases: [HMC, Hamilton Monte Carlo, hybrid Monte Carlo] }
+  - { zh: 蛙跳积分, en: leapfrog integrator, aliases: [leapfrog step, leapfrog steps, 蛙跳法] }
+  - { zh: 质量矩阵, en: mass matrix, scope: ["3"] }
+  - { zh: 近似贝叶斯计算, en: approximate Bayesian computation }
+  - { zh: 无似然推断, en: likelihood-free inference, aliases: [likelihood-free method] }
+  - { zh: ABC-MCMC, en: ABC-MCMC }
+  - { zh: 贝叶斯非参数, en: Bayesian nonparametrics, aliases: [Bayesian nonparametric model] }
+  - { zh: Dirichlet 过程, en: Dirichlet process, aliases: [狄利克雷过程] }
+  - { zh: 折棍过程, en: stick-breaking process, aliases: [stick-breaking representation, stick-breaking construction, 折棍构造] }
+  - { zh: 中餐馆过程, en: Chinese restaurant process }
+  - { zh: Dirichlet 过程混合模型, en: Dirichlet process mixture, aliases: [Dirichlet process mixture model, DP mixture] }
+  - { zh: 集中参数, en: concentration parameter, scope: ["3"] }
+  - { zh: 基分布, en: base distribution, scope: ["3"] }
 
   # design and analysis of experiments (3.8)
   - { zh: 设计实验, en: designed experiment, aliases: [实验设计, 试验设计, design of experiments, DOE, experimental design] }
