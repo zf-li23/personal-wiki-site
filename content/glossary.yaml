@@ -1997,6 +1997,40 @@ terms:
   - { zh: 区组混杂, en: confounding with blocks, aliases: [与区组混杂, confounded with blocks] }
   - { zh: 定义对照, en: defining contrast, aliases: [defining contrasts] }
   - { zh: 广义交互作用, en: generalized interaction, aliases: [广义交互效应] }
+  - { zh: 强度, en: strength, aliases: [strength of an orthogonal array], scope: ["3.8"] }
+  - { zh: 因子筛选, en: factor screening }
+  - { zh: 序贯实验, en: sequential experimentation, aliases: [sequential experiment], scope: ["3.8"] }
+  - { zh: 基本设计, en: basic design, scope: ["3.8"] }
+  - { zh: 设计生成元, en: design generator, scope: ["3.8"] }
+  - { zh: 定义关系, en: defining relation }
+  - { zh: 分辨度, en: design resolution, aliases: [resolution, 设计分辨度], scope: ["3.8"] }   # beats the unscoped logic "resolution" inside 3.8
+  - { zh: 定义字, en: defining word, scope: ["3.8"] }
+  - { zh: 字长, en: wordlength, aliases: [word length], scope: ["3.8"] }
+  - { zh: 别名, en: alias, aliases: [aliases, aliasing, 别名关系], scope: ["3.8"] }
+  - { zh: 别名结构, en: alias structure }
+  - { zh: 纯净效应, en: clear effect, aliases: [clear effects], scope: ["3.8"] }
+  - { zh: 强纯净效应, en: strongly clear effect, scope: ["3.8"] }
+  - { zh: 最大分辨度准则, en: maximum resolution criterion }
+  - { zh: 验证实验, en: confirmation experiment, aliases: [confirmation run, 确认实验] }
+  - { zh: 主部分, en: principal fraction }
+  - { zh: 互补部分, en: alternate fraction, aliases: [complementary fraction, 备选部分] }
+  - { zh: 完全定义关系, en: complete defining relation }
+  - { zh: 定义对照子群, en: defining contrast subgroup }
+  - { zh: 字长型, en: wordlength pattern, aliases: [word length pattern] }
+  - { zh: 最小低阶混杂, en: minimum aberration, aliases: [低阶混杂, 最小低阶混杂准则, minimum aberration criterion] }
+  - { zh: 折叠反转, en: fold-over, aliases: [折叠-反转, foldover, fold-over design] }
+  - { zh: 完全折叠反转, en: full fold-over, aliases: [全折叠] }
+  - { zh: 单因子折叠反转, en: single-factor fold-over, aliases: [semi-fold-over, 半折叠] }
+  - { zh: 伪因子, en: pseudo-factor, aliases: [pseudo-factors, pseudo factor] }
+  - { zh: 导出因子, en: derived factor }
+  - { zh: 交互效应分量, en: interaction component, aliases: [交互作用分量], scope: ["3.8"] }
+  - { zh: 完全混杂, en: complete confounding, aliases: [completely confounded], scope: ["3.8"] }
+  - { zh: 部分混杂, en: partial confounding, aliases: [partially confounded], scope: ["3.8"] }
+  - { zh: 裂区设计, en: split-plot design, aliases: [split-plot designs, 裂区实验, split-plot experiment] }
+  - { zh: 整区, en: whole plot, aliases: [whole plots, 主区], scope: ["3.8"] }
+  - { zh: 裂区, en: subplot, aliases: [subplots, 副区], scope: ["3.8"] }
+  - { zh: 正交表, en: orthogonal array, aliases: [OA, orthogonal arrays] }
+  - { zh: 混合水平正交表, en: mixed-level orthogonal array, aliases: [asymmetric orthogonal array, 非对称正交表] }
 
   # causal inference (3.9)
   - { zh: Markov 父节点, en: Markov parents, aliases: [Markov parent], scope: ["3.9"] }
