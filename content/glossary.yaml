@@ -1979,6 +1979,24 @@ terms:
   - { zh: 希腊–拉丁方设计, en: Graeco-Latin square design, aliases: [正交拉丁方设计] }
   - { zh: 遗留效应平衡, en: balanced for carryover effects, aliases: [残留效应平衡] }
   - { zh: Williams 设计, en: Williams design, aliases: [Williams square, Williams designs] }
+  - { zh: 两水平析因设计, en: two-level factorial design, aliases: [2^k 析因设计, 2^k factorial design, 两水平完全析因设计] }
+  - { zh: 筛选设计, en: screening design, aliases: [筛选实验, screening experiment] }
+  - { zh: Yates 记号, en: Yates notation }
+  - { zh: 析因效应, en: factorial effect, aliases: [factorial effects] }
+  - { zh: 效应对照, en: effect contrast }
+  - { zh: 正交对照, en: orthogonal contrasts, aliases: [orthogonal contrast] }
+  - { zh: 编码变量, en: coded variable, aliases: [coded variables, 编码因子] }
+  - { zh: 响应曲面, en: response surface }
+  - { zh: 效应排序原则, en: effect hierarchy principle, aliases: [hierarchical ordering principle, 效应层次原则] }
+  - { zh: 效应稀疏原则, en: effect sparsity principle }
+  - { zh: 效应遗传原则, en: effect heredity principle }
+  - { zh: 单次重复析因设计, en: unreplicated factorial design, aliases: [无重复析因设计, single-replicate factorial, unreplicated factorial] }
+  - { zh: 半正态图, en: half-normal plot, aliases: [半正态概率图, half-normal probability plot] }
+  - { zh: 伪标准误, en: pseudo standard error, aliases: [Lenth 伪标准误, "Lenth's pseudo standard error", PSE] }
+  - { zh: 散度效应, en: dispersion effect, aliases: [dispersion effects] }
+  - { zh: 区组混杂, en: confounding with blocks, aliases: [与区组混杂, confounded with blocks] }
+  - { zh: 定义对照, en: defining contrast, aliases: [defining contrasts] }
+  - { zh: 广义交互作用, en: generalized interaction, aliases: [广义交互效应] }
 
   # causal inference (3.9)
   - { zh: Markov 父节点, en: Markov parents, aliases: [Markov parent], scope: ["3.9"] }
