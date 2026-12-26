@@ -1998,7 +1998,6 @@ terms:
   - { zh: 定义对照, en: defining contrast, aliases: [defining contrasts] }
   - { zh: 广义交互作用, en: generalized interaction, aliases: [广义交互效应] }
   - { zh: 强度, en: strength, aliases: [strength of an orthogonal array], scope: ["3.8"] }
-  - { zh: 因子筛选, en: factor screening }
   - { zh: 序贯实验, en: sequential experimentation, aliases: [sequential experiment], scope: ["3.8"] }
   - { zh: 基本设计, en: basic design, scope: ["3.8"] }
   - { zh: 设计生成元, en: design generator, scope: ["3.8"] }
