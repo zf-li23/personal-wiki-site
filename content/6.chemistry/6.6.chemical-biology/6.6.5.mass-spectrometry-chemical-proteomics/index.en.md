@@ -203,7 +203,7 @@ A probe has three parts: a reactive group (the warhead), which is an electrophil
 |---|---|---|---|
 | Serine hydrolases | fluorophosphonate (FP) | active-site serine | one probe labels dozens of enzymes of a large superfamily |
 | Cysteine proteases | epoxysuccinate (E-64 derivatives), acyloxymethyl ketone, vinyl sulfone | active-site cysteine | the thiolate opens the epoxide or displaces the acyloxy group |
-| Proteasome (Thr) | vinyl sulfone, epoxyketone (epoxomicin) | N-terminal threonine | the epoxyketone reacts with both the hydroxyl and the amine of the same residue, giving a morpholine ring |
+| Proteasome (Thr) | vinyl sulfone, epoxyketone (epoxomicin) | N-terminal threonine | the epoxyketone reacts with both the hydroxyl and the amine of the same residue, giving a seven-membered 1,4-oxazepane ring |
 | Kinases | acyl phosphate of ATP or ADP (with a desthiobiotin) | conserved lysine in the ATP site | binds like ATP and acylates the lysine |
 | Glycosidases | cyclophellitol epoxides or aziridines | catalytic carboxylate | mimic the oxocarbenium-like transition state |
 | Deubiquitinases | ubiquitin with a vinyl sulfone or a propargylamide warhead | active-site cysteine | the protein itself is the recognition element |

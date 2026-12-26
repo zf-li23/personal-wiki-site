@@ -107,7 +107,7 @@ A single example shows how the toolkits are chained. KRAS G12C, treated in [Sect
 ```mermaid
 flowchart TD
   A["Existence: the mutant is found\nby sequencing 6.6.4"] --> B["Function: the dependence is shown\nby chemical genetics and CRISPR\n6.6.7, 6.6.8"]
-  B --> C["Mechanism: the switch of GDP and GTP\nand its covalent trapping 6.6.10"]
+  B --> C["Mechanism: the switch of GDP and GTP\nand its covalent trapping 6.6.15"]
   C --> D["Hit: covalent tethering finds\na hidden pocket 6.6.15, 6.6.14"]
   D --> E["Optimization: affinity, ADME,\nbioisosteres 6.6.15"]
   E --> F["Engagement and selectivity\nin cells: competitive ABPP 6.6.5"]
