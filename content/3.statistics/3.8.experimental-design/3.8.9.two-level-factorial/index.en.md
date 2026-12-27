@@ -226,7 +226,7 @@ Model 2: yield ~ A * B
 
 The coefficients $27.5=\bar y_{\cdot\cdot}$, $4.167=A/2$ and $-2.5=B/2$ are exactly those of the full model (orthogonality); only the residual standard error and the degrees of freedom change, because $\mathrm{SS}_{AB}=8.33$ joins the error. The **general linear test** comparing the two models gives $F=2.128=1.459^2$, the square of the $t$ statistic of the interaction in the full model, with the same $p$-value $0.183$. The residuals of the refined model should then be checked as in [3.8.5](/3.8.5) (normal probability plot, residuals against fitted values and against run order); for these data they show no problems.
 
-The regression model can be used to generate *response surface* plots: the fitted response as a function of the factors, drawn as a surface or as contours. To construct them in terms of the natural factor levels, substitute $x_1=(\text{concentration}-20)/5$ and $x_2=(\text{catalyst}-1.5)/0.5$:
+The regression model can be used to generate **response surface** plots: the fitted response as a function of the factors, drawn as a surface or as contours. To construct them in terms of the natural factor levels, substitute $x_1=(\text{concentration}-20)/5$ and $x_2=(\text{catalyst}-1.5)/0.5$:
 
 $$
 \hat y=27.5+4.167\,\frac{\text{conc}-20}{5}-2.5\,\frac{\text{cat}-1.5}{0.5}=18.333+0.833\,\text{conc}-5.000\,\text{cat}.

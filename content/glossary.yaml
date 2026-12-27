@@ -2015,7 +2015,7 @@ terms:
   - { zh: 别名, en: alias, aliases: [aliases, aliasing, 别名关系], scope: ["3.8"] }
   - { zh: 别名结构, en: alias structure }
   - { zh: 纯净效应, en: clear effect, aliases: [clear effects], scope: ["3.8"] }
-  - { zh: 强纯净效应, en: strongly clear effect, scope: ["3.8"] }
+  - { zh: 强纯净效应, en: strongly clear effect, aliases: [strongly clear], scope: ["3.8"] }
   - { zh: 最大分辨度准则, en: maximum resolution criterion }
   - { zh: 验证实验, en: confirmation experiment, aliases: [confirmation run, 确认实验] }
   - { zh: 主部分, en: principal fraction }
