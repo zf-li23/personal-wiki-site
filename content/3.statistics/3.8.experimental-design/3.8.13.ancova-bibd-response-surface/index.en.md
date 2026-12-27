@@ -467,7 +467,7 @@ The design matrix with $E=BCD$, the three replicate free heights, and for each r
 The analysis of location effects (effects on the mean) follows the strategy for full factorial experiments ([3.8.9](/3.8.9)), except that each estimate belongs to an alias set. With $I=BCDE$:
 
 - $B=CDE$, $C=BDE$, $D=BCE$, $E=BCD$; $BC=DE$, $BD=CE$, $BE=CD$;
-- $Q=BCDEQ$; $BQ=CDEQ$, $CQ=BDEQ$, $DQ=BCEQ$, $\mathbb{E}Q=BCDQ$; $BCQ=DEQ$, $BDQ=CEQ$, $CDQ=BEQ$.
+- $Q=BCDEQ$; $BQ=CDEQ$, $CQ=BDEQ$, $DQ=BCEQ$, ${E}Q=BCDQ$; $BCQ=DEQ$, $BDQ=CEQ$, $CDQ=BEQ$.
 
 Fitting the saturated model to all $48$ observations with **coded variables** gives $15$ estimable coefficients (half the **factorial effects**), each with standard error $0.0186$; the others are reported as not defined because they are aliases. The significant ones are
 
@@ -622,7 +622,7 @@ A Box–Behnken design requires at least three continuous factors and always use
 
 - **Analysis of covariance** adds a measured nuisance variable to the ANOVA model, $Y_{ij}=\mu+\tau_i+\gamma(x_{ij}-\bar x_{\cdot\cdot})+\varepsilon_{ij}$ (Definition 13.1.2), assuming linearity, parallel lines and a covariate unaffected by the treatments. It reduces the error variance ($\mathrm{SS}_{\mathrm{E}}=E_{yy}-E_{xy}^2/E_{xx}$, Proposition 13.1.1) and compares treatments at a common covariate value through the adjusted means $\bar y_{i\cdot}-\hat\gamma(\bar x_{i\cdot}-\bar x_{\cdot\cdot})$ (Definition 13.1.3), which are least squares means.
 - The treatment test is a general linear test against the model with the covariate only (Theorem 13.1.1); in practice: check the slopes, test equal slopes by the treatment-by-covariate interaction, then fit the equal-slopes model with the covariate first. Covariate balance still matters, for precision and robustness to the model (Proposition 13.1.2).
-- A balanced incomplete block design has blocks of size $k<t$ in which every pair of treatments meets $\lambda$ times; $tr=bk$ and $\lambda(t-1)=r(k-1)$ (Proposition 13.2.1), and $b\ge t$ (Theorem 13.2.1).
+- A **balanced incomplete block design** has blocks of size $k<t$ in which every pair of treatments meets $\lambda$ times; $tr=bk$ and $\lambda(t-1)=r(k-1)$ (Proposition 13.2.1), and $b\ge t$ (Theorem 13.2.1).
 - Intrablock analysis: $Q_i=y_{i\cdot}-\frac1k\sum_jn_{ij}y_{\cdot j}$, $\hat\tau_i=kQ_i/(\lambda t)$, $\mathrm{SS}_{\mathrm{Tr(adj)}}=k\sum Q_i^2/(\lambda t)$ with blocks fitted first (Theorem 13.2.2); every pairwise difference has variance $2k\sigma^2/(\lambda t)$ (Proposition 13.2.2), and the efficiency factor is $\lambda t/(rk)$.
 - **Robust parameter design** for a nominal-the-best problem (Definition 13.3.1) models the location $\bar y_i$ and the dispersion $\ln s_i^2$ of replicated runs. The two-step procedure (Algorithm 13.3.1) minimizes the dispersion and then moves the mean to target with an adjustment factor (Definition 13.3.2); alternatively, minimize $(\hat y-T)^2+\exp(\hat z)$. Control-by-noise interactions are the key to robustness, which affects the choice of the fraction.
 - **Response surface** designs fit the second-order model economically: the central composite design (Definition 13.4.1: factorial, axial and center points; rotatable when $\alpha=n_F^{1/4}$; variants CCC, CCI, CCF) and the Box–Behnken design (Definition 13.4.2: edge midpoints, three levels, no extreme corners).
@@ -655,7 +655,7 @@ A Box–Behnken design requires at least three continuous factors and always use
 
 7. Five two-level factors are studied in $16$ runs. Write the design in the form $2^{x}$ and explain why, in the leaf spring experiment, $d_2\colon E=BCD$ was preferred to the resolution V design $d_1\colon Q=BCDE$.
 
-   **Answer** It is a $2^{5-1}$ design. In robust parameter design the control-by-noise interactions $BQ,CQ,DQ,\mathbb{E}Q$ are what make robustness possible, so they should be estimable without doubt. In $d_2$ the noise factor $Q$ is not in the defining word, and each $XQ$ is aliased only with a four-factor interaction (strongly clear), whereas in $d_1$ each two-factor interaction is aliased with a three-factor interaction. The price of $d_2$ is that the interactions among the control factors are aliased in pairs.
+   **Answer** It is a $2^{5-1}$ design. In robust parameter design the control-by-noise interactions $BQ,CQ,DQ,{E}Q$ are what make robustness possible, so they should be estimable without doubt. In $d_2$ the noise factor $Q$ is not in the defining word, and each $XQ$ is aliased only with a four-factor interaction (strongly clear), whereas in $d_1$ each two-factor interaction is aliased with a three-factor interaction. The price of $d_2$ is that the interactions among the control factors are aliased in pairs.
 
 8. Why does the two-step procedure for a nominal-the-best problem first minimize the dispersion and then adjust the location, while for a larger-the-better problem the order is reversed?
 
