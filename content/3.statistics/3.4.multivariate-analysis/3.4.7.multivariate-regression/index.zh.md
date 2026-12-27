@@ -10,7 +10,7 @@ source_hash: 206a2788b148
 
 ### 7.1.1. 响应与协变量
 
-数据由 $n$ 个个体组成，每个个体有一个响应和 $p$ 个协变量。响应变量（response）记为 $Y$；协变量（covariate，也称预测变量）记为 $X_1,\dots,X_p$，合成 $\boldsymbol{X}=(X_1,\dots,X_p)^{\mathsf T}$。对这样的数据可以提出两类问题：
+数据由 $n$ 个个体组成，每个个体有一个响应和 $p$ 个协变量。响应变量（response）记为 $Y$；协变量（covariate），也称预测变量，记为 $X_1,\dots,X_p$，合成 $\boldsymbol{X}=(X_1,\dots,X_p)^{\mathsf T}$。对这样的数据可以提出两类问题：
 
 - 描述：$Y$ 与 $\boldsymbol{X}$ 有怎样的关联（身高与体重、收入与教育和工作经验之间是什么关系）？
 - 预测：给定新的协变量向量 $\boldsymbol{x}^*$，应当预期怎样的响应 $Y^*$？

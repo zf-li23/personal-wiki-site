@@ -2037,6 +2037,16 @@ terms:
   - { zh: 裂区, en: subplot, aliases: [subplots, 副区], scope: ["3.8"] }
   - { zh: 正交表, en: orthogonal array, aliases: [OA, orthogonal arrays] }
   - { zh: 混合水平正交表, en: mixed-level orthogonal array, aliases: [asymmetric orthogonal array, 非对称正交表] }
+  - { zh: 协变量, en: covariate, aliases: [伴随变量, concomitant variable, covariates, concomitant variables], scope: ["3"] }
+  - { zh: 调整处理均值, en: adjusted treatment mean, aliases: [adjusted treatment means, 调整均值, adjusted mean, adjusted means], scope: ["3.8"] }
+  - { zh: 不完全区组设计, en: incomplete block design, aliases: [incomplete block designs] }
+  - { zh: 平衡不完全区组设计, en: balanced incomplete block design, aliases: [BIBD, balanced incomplete block designs] }
+  - { zh: 望目问题, en: nominal-the-best, aliases: [nominal-the-best problem, 望目特性] }
+  - { zh: 调节因子, en: adjustment factor, aliases: [adjustment factors], scope: ["3.8"] }
+  - { zh: 中心复合设计, en: central composite design, aliases: [central composite designs, Box–Wilson design] }
+  - { zh: Box–Behnken 设计, en: Box–Behnken design, aliases: [Box-Behnken design, BBD] }
+  - { zh: 轴点, en: axial point, aliases: [axial points, 星点, star point, star points], scope: ["3.8"] }   # pivot (4.1, 4.3) shares the zh name
+  - { zh: 中心点, en: center point, aliases: [center points, center run, center runs], scope: ["3.8"] }   # medoid (3.4, 4.6) shares the zh name
 
   # causal inference (3.9)
   - { zh: Markov 父节点, en: Markov parents, aliases: [Markov parent], scope: ["3.9"] }
