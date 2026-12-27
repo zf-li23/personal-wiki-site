@@ -149,7 +149,7 @@ $$
 $$
 y_{ij} = (\beta_0 + b_{0i}) + \beta_1 t_{ij} + \varepsilon_{ij}
 $$
-称为**随机截距**（random intercept）模型：每人有自己的起点，变化速度相同。
+称为**随机截距**模型：每人有自己的起点，变化速度相同。
 
 $$
 y_{ij} = (\beta_0 + b_{0i}) + (\beta_1 + b_{1i})t_{ij} + \varepsilon_{ij}, \qquad \begin{pmatrix} b_{0i} \\ b_{1i}\end{pmatrix} \sim \mathcal{N}_2\left(\boldsymbol{0}, \begin{pmatrix}\sigma_0^2 & \sigma_{01} \\ \sigma_{01} & \sigma_1^2\end{pmatrix}\right)

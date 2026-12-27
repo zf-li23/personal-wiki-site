@@ -1919,6 +1919,13 @@ terms:
   - { zh: Dirichlet 过程混合模型, en: Dirichlet process mixture, aliases: [Dirichlet process mixture model, DP mixture] }
   - { zh: 集中参数, en: concentration parameter, scope: ["3"] }
   - { zh: 基分布, en: base distribution, scope: ["3"] }
+  - { zh: 固定效应, en: fixed effect, aliases: [fixed effects], scope: ["3"] }
+  - { zh: 随机效应, en: random effect, aliases: [random effects], scope: ["3"] }
+  - { zh: 随机截距与斜率模型, en: random intercept and slope model, aliases: [random slope model, varying-intercept varying-slope model] }
+  - { zh: 分层线性模型, en: hierarchical linear model, aliases: [多层模型, multilevel model, 层次线性模型] }
+  - { zh: Gauss 过程, en: Gaussian process, aliases: [高斯过程] }
+  - { zh: 非中心化参数化, en: non-centered parametrization, aliases: [non-centered parameterization] }
+  - { zh: 参数扩展, en: parameter expansion }
 
   # design and analysis of experiments (3.8)
   - { zh: 设计实验, en: designed experiment, aliases: [实验设计, 试验设计, design of experiments, DOE, experimental design] }
