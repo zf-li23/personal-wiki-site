@@ -98,7 +98,7 @@ In both procedures the shrinkage step guarantees that a point is found after fin
 
 The Gibbs sampler and **random walk Metropolis** explore the posterior by local, undirected steps. In high dimensions or along narrow, strongly correlated ridges such steps must be small to be accepted, and the chain covers a distance proportional only to the square root of the number of iterations. *Hamiltonian Monte Carlo* (HMC) borrows from the deterministic simulation of physical systems to guide the proposals: a particle moving on a surface whose height is $-\log p(\theta\mid y)$ slides down toward high-density regions and up the other side, travelling far in one proposal while keeping its total energy. The method was introduced by Duane, Kennedy, Pendleton and Roweth (1987) in lattice field theory under the name *hybrid Monte Carlo*, since it combines MCMC with deterministic simulation; Neal brought it into statistics.
 
-HMC introduces a *momentum* variable $\phi_j$ for each parameter $\theta_j$ and samples from the joint density
+HMC introduces a momentum variable $\phi_j$ for each parameter $\theta_j$ and samples from the joint density
 
 $$
 p(\theta,\phi\mid y)=p(\theta\mid y)\,p(\phi),\qquad\phi\sim\mathcal{N}_d(\boldsymbol{0},M),
