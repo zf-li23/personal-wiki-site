@@ -543,7 +543,7 @@ terms:
   - { zh: 一致连续, en: uniform continuity, aliases: [uniformly continuous] }
   - { zh: 泰勒公式, en: "Taylor's formula", aliases: [Taylor 公式, "Taylor's theorem"] }
   - { zh: 线性组合, en: linear combination }
-  - { zh: 线性变换, en: linear transformation, aliases: [linear operator] }
+  - { zh: 线性变换, en: linear transformation, aliases: [linear operator, 线性算符] }
   - { zh: 表示矩阵, en: matrix of a linear map, aliases: [standard matrix] }
   - { zh: 单位矩阵, en: identity matrix }
   - { zh: 对角矩阵, en: diagonal matrix }
@@ -722,7 +722,7 @@ terms:
   - { zh: 正规矩阵, en: normal matrix }
   - { zh: 谱定理, en: spectral theorem }
   - { zh: 自伴随算子, en: self-adjoint operator, aliases: [对称变换, symmetric transformation] }
-  - { zh: Hermite 变换, en: Hermitian operator, aliases: [埃尔米特变换] }
+  - { zh: Hermite 变换, en: Hermitian operator, aliases: [埃尔米特变换, 厄米算符, Hermite 算符] }
   - { zh: Hermite 矩阵, en: Hermitian matrix, aliases: [埃尔米特矩阵] }
   - { zh: 反 Hermite 矩阵, en: skew-Hermitian matrix }
   - { zh: 极分解, en: polar decomposition }
@@ -4925,7 +4925,7 @@ terms:
   - { zh: 横模, en: transverse mode }
   - { zh: 分子光谱, en: molecular spectrum, aliases: [molecular spectra] }
   - { zh: 带状光谱, en: band spectrum }
-  - { zh: 选择定则, en: selection rule, aliases: [selection rules] }
+  - { zh: 选择定则, en: selection rule, aliases: [selection rules, 选律, 光谱选律] }
   - { zh: 晶体, en: crystal }
   - { zh: 非晶体, en: amorphous solid }
   - { zh: 准晶体, en: quasicrystal }
@@ -5357,6 +5357,59 @@ terms:
   - { zh: 投影算符, en: projection operator, scope: ["6"] }
   - { zh: 直积表示, en: direct product representation }
   - { zh: 全对称表示, en: totally symmetric representation, aliases: [全对称不可约表示, totally symmetric irreducible representation] }
+  - { zh: Born–Oppenheimer 近似, en: Born–Oppenheimer approximation, aliases: [BO 近似, 玻恩–奥本海默近似, Born-Oppenheimer approximation] }
+  - { zh: 非绝热耦合, en: non-adiabatic coupling, aliases: [nonadiabatic coupling] }
+  - { zh: Heitler–London 方法, en: Heitler–London method, aliases: [Heitler–London 理论, Heitler–London theory] }
+  - { zh: 重叠积分, en: overlap integral }
+  - { zh: 共振积分, en: resonance integral }
+  - { zh: 宇称, en: parity, scope: ["5", "6"] }
+  - { zh: 组态相互作用, en: configuration interaction }
+  - { zh: Pauli 排斥, en: Pauli repulsion, aliases: [泡利排斥] }
+  - { zh: 期望值, en: expectation value, scope: ["5", "6", "7"] }
+  - { zh: 可观测量, en: observable, scope: ["5", "6", "7"] }
+  - { zh: 对易子, en: commutator, scope: ["5", "6", "7"] }   # beats the unscoped group-theory 换位子 in physics, chemistry and biology
+  - { zh: 原子单位制, en: atomic units, aliases: [原子单位] }
+  - { zh: Dirac 符号, en: Dirac notation, aliases: [狄拉克符号, bra–ket notation, bra-ket 符号] }
+  - { zh: 完备性关系, en: completeness relation, aliases: [closure relation] }
+  - { zh: 量子力学的基本假设, en: postulates of quantum mechanics }
+  - { zh: Robertson 不确定性关系, en: Robertson uncertainty relation }
+  - { zh: 刚性转子, en: rigid rotor }
+  - { zh: 升降算符, en: ladder operators, aliases: [产生算符, 湮灭算符, 上升算符, 下降算符, creation operator, annihilation operator] }
+  - { zh: 微扰理论, en: perturbation theory, aliases: [微扰论] }
+  - { zh: 闭合近似, en: closure approximation }
+  - { zh: Fermi 黄金规则, en: "Fermi's golden rule", aliases: [费米黄金规则] }
+  - { zh: 变分原理, en: variational principle }
+  - { zh: 试探函数, en: trial function, aliases: [trial wavefunction] }
+  - { zh: 线性变分法, en: linear variation method, aliases: [Ritz 方法, Rayleigh–Ritz 方法, Rayleigh–Ritz method] }
+  - { zh: 久期方程, en: secular equation, aliases: [久期行列式, secular determinant, secular equations] }
+  - { zh: 类氢原子, en: hydrogen-like atom, aliases: [单电子原子, hydrogenic atom] }
+  - { zh: 位力定理, en: virial theorem, aliases: [维里定理] }
+  - { zh: 量子初轨效应, en: quantum primogenic effect, aliases: [primogenic effect] }
+  - { zh: Pauli 矩阵, en: Pauli matrices, aliases: [泡利矩阵, Pauli matrix] }
+  - { zh: 自旋轨道, en: spin orbital, aliases: [spin-orbital] }
+  - { zh: 轨道近似, en: orbital approximation }
+  - { zh: Hartree 乘积, en: Hartree product }
+  - { zh: Coulomb 积分, en: Coulomb integral, aliases: [库仑积分], scope: ["6"] }
+  - { zh: 交换积分, en: exchange integral, scope: ["5", "6", "7"] }
+  - { zh: Fermi 空穴, en: Fermi hole, aliases: [费米空穴, exchange hole] }
+  - { zh: Pauli 原理, en: Pauli principle, aliases: [泡利原理, 反对称原理, antisymmetry principle] }
+  - { zh: Slater 行列式, en: Slater determinant, aliases: [斯莱特行列式] }
+  - { zh: 自旋相关, en: spin correlation, scope: ["5", "6"] }
+  - { zh: 独立粒子近似, en: independent-particle approximation }
+  - { zh: 中心场近似, en: central-field approximation }
+  - { zh: 自洽场方法, en: self-consistent field method, aliases: [自洽场, SCF, self-consistent field] }
+  - { zh: Hartree–Fock 方法, en: Hartree–Fock method, aliases: [HF 方法, Hartree-Fock method] }
+  - { zh: Koopmans 定理, en: "Koopmans' theorem" }
+  - { zh: 电子相关, en: electron correlation }
+  - { zh: 自旋–轨道耦合常数, en: spin–orbit coupling constant, aliases: [旋轨耦合常数, spin-orbit coupling constant] }
+  - { zh: 精细结构常数, en: fine-structure constant }
+  - { zh: 量子电动力学, en: quantum electrodynamics, aliases: [QED] }
+  - { zh: Lamb 位移, en: Lamb shift, aliases: [兰姆位移] }
+  - { zh: Clebsch–Gordan 级数, en: Clebsch–Gordan series }
+  - { zh: LS 耦合, en: Russell–Saunders coupling, aliases: [L–S 耦合, Russell–Saunders 耦合, LS coupling] }
+  - { zh: jj 耦合, en: jj coupling, aliases: [jj-coupling] }
+  - { zh: Laporte 规则, en: Laporte rule, aliases: [Laporte 选律, 拉波特规则] }
+  - { zh: Stark 效应, en: Stark effect, aliases: [斯塔克效应] }
 
   # chemistry: physical chemistry (6.3)
   - { zh: 电解质, en: electrolyte }

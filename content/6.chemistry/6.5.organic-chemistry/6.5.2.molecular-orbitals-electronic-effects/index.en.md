@@ -1,7 +1,7 @@
 ---
 title: Molecular Orbitals and Electronic Effects
 description: LCAO and Hückel molecular orbital theory (secular equations, analytic solutions for ethene and the allyl system, general solutions for chain and ring conjugated systems, eigenvalues with numpy, delocalization energy and bond order); the origin, strength and experimental evidence of the inductive effect, polarizability, the conjugation effect, hyperconjugation and the field effect, and how they show up in acidity, carbocation stability and alkene stability.
-source_hash: 60277ede423e
+source_hash: fcd83bd8effc
 ---
 
 [6.5.1](/6.5.1) described organic molecules with Lewis structures and **resonance structures**; in this chapter we reexamine the distribution of electrons from the viewpoint of molecular orbitals and classify the ways in which substituents influence electron distribution into several electronic effects. The first half treats Hückel molecular orbital theory, which reduces the π-electron problem of a conjugated system to the eigenvalue problem of a real symmetric matrix ([2.1.7](/2.1.7)) and can be solved with numpy in a few lines ([4.4.3](/4.4.3)). Its results (energy levels, nodes, delocalization stabilization, charge distribution) are the common basis for understanding resonance ([6.5.1](/6.5.1)), pericyclic reactions ([6.5.12](/6.5.12)), aromaticity ([6.5.13](/6.5.13)) and ultraviolet absorption ([6.5.6](/6.5.6)). The second half treats the inductive effect, polarizability, the conjugation effect, hyperconjugation and the field effect. These explain the strength of acids ([6.5.3](/6.5.3)), the stability of carbocations and radicals ([6.5.7](/6.5.7), [6.5.8](/6.5.8)), the stability of alkenes and directing effects on aromatic rings ([6.5.14](/6.5.14)), and are the main tools of qualitative reasoning throughout the course. Atomic orbitals and the molecular orbitals of diatomic molecules were covered in [6.1.3](/6.1.3#sec-3.6) and are only reviewed here.
@@ -28,8 +28,8 @@ In a planar conjugated molecule (alkene, polyene, arene) the $2p_z$ orbital of e
 **Definition 2.2.1 (Hückel Molecular Orbital Method)** The method of finding π molecular orbitals with one p orbital on each atom of a conjugated system as the basis, under the following approximations, is called the **Hückel molecular orbital method** (HMO):
 
 1. the overlap integral $S_{rs} = \int\varphi_r\varphi_s\,\mathrm{d}\tau = \delta_{rs}$ (the atomic orbitals are orthonormal);
-2. the diagonal matrix element $H_{rr} = \alpha$, called the *Coulomb integral*, represents the energy of an electron in an isolated $2p$ orbital;
-3. between two adjacent (directly bonded) atoms $H_{rs} = \beta$, called the *resonance integral*, and between nonadjacent atoms $H_{rs} = 0$.
+2. the diagonal matrix element $H_{rr} = \alpha$, called the **Coulomb integral**, represents the energy of an electron in an isolated $2p$ orbital;
+3. between two adjacent (directly bonded) atoms $H_{rs} = \beta$, called the **resonance integral**, and between nonadjacent atoms $H_{rs} = 0$.
 
 Both $\alpha$ and $\beta$ are negative and are treated as empirical parameters.
 

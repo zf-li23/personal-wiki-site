@@ -27,12 +27,12 @@ $n$ 个原子轨道组合出 $n$ 个分子轨道。系数 $c_{rk}$ 排成矩阵 
 **定义 2.2.1（Hückel 分子轨道法）** 以共轭体系中每个原子的一个 p 轨道为基，按下列近似求 π 分子轨道的方法称为 **Hückel 分子轨道法**（HMO）：
 
 1. 重叠积分 $S_{rs} = \int\varphi_r\varphi_s\,\mathrm{d}\tau = \delta_{rs}$（原子轨道正交归一）；
-2. 对角的矩阵元 $H_{rr} = \alpha$，称为 Coulomb 积分（coulomb integral），表示电子在孤立的 $2p$ 轨道中的能量；
-3. 相邻（直接成键）的两个原子之间 $H_{rs} = \beta$，称为共振积分（resonance integral），不相邻的原子之间 $H_{rs} = 0$。
+2. 对角的矩阵元 $H_{rr} = \alpha$，称为 **Coulomb 积分**，表示电子在孤立的 $2p$ 轨道中的能量；
+3. 相邻（直接成键）的两个原子之间 $H_{rs} = \beta$，称为**共振积分**，不相邻的原子之间 $H_{rs} = 0$。
 
 $\alpha$ 与 $\beta$ 都是负数，作为经验参数处理。
 
-由变分原理，系数满足久期方程（secular equations）
+由变分原理，系数满足**久期方程**
 
 $$
 \sum_{s=1}^{n}\left(H_{rs} - ES_{rs}\right)c_s = 0, \qquad r = 1, \dots, n,
