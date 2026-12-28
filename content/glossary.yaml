@@ -5410,6 +5410,36 @@ terms:
   - { zh: jj 耦合, en: jj coupling, aliases: [jj-coupling] }
   - { zh: Laporte 规则, en: Laporte rule, aliases: [Laporte 选律, 拉波特规则] }
   - { zh: Stark 效应, en: Stark effect, aliases: [斯塔克效应] }
+  - { zh: 正则分子轨道, en: canonical molecular orbital, aliases: [离域分子轨道, canonical orbital] }
+  - { zh: 定域分子轨道, en: localized molecular orbital, aliases: [LMO, 定域轨道] }
+  - { zh: Mulliken 布居分析, en: Mulliken population analysis, aliases: [Mulliken 电荷, Mulliken charge] }
+  - { zh: 自然轨道, en: natural orbital }
+  - { zh: 自然键轨道, en: natural bond orbital, aliases: [NBO, NBO 分析] }
+  - { zh: 分子中的原子理论, en: quantum theory of atoms in molecules, aliases: [QTAIM, AIM 分析, Bader 分析, atoms in molecules] }
+  - { zh: σ–π 分离, en: σ–π separation }
+  - { zh: 配位场理论, en: ligand field theory, aliases: [LFT] }
+  - { zh: π 给体配体, en: π-donor ligand }
+  - { zh: π 受体配体, en: π-acceptor ligand }
+  - { zh: Tanabe–Sugano 图, en: Tanabe–Sugano diagram, aliases: [田边–菅野图] }
+  - { zh: Fock 算符, en: Fock operator }
+  - { zh: Roothaan–Hall 方程, en: Roothaan–Hall equations, aliases: [Roothaan 方程, Hartree–Fock–Roothaan 方程] }
+  - { zh: 基组, en: basis set }
+  - { zh: Slater 型轨道, en: Slater-type orbital, aliases: [STO] }
+  - { zh: Gauss 型轨道, en: Gaussian-type orbital, aliases: [GTO, 高斯型轨道] }
+  - { zh: 收缩 Gauss 函数, en: contracted Gaussian function }
+  - { zh: 完备基组极限, en: complete basis set limit, aliases: [CBS 极限, CBS limit] }
+  - { zh: 电子相关能, en: correlation energy, aliases: [相关能] }
+  - { zh: 后 Hartree–Fock 方法, en: post-Hartree–Fock methods, aliases: [后 HF 方法, post-Hartree–Fock method] }
+  - { zh: 尺寸一致性, en: size consistency }
+  - { zh: 耦合簇方法, en: coupled cluster method, aliases: [CCSD, CCSD(T), coupled cluster] }
+  - { zh: Møller–Plesset 微扰理论, en: Møller–Plesset perturbation theory, aliases: [MP2, MP 微扰理论] }
+  - { zh: 密度泛函理论, en: density functional theory }
+  - { zh: Hohenberg–Kohn 定理, en: Hohenberg–Kohn theorems, aliases: [Hohenberg–Kohn theorem, HK 定理] }
+  - { zh: Kohn–Sham 方程, en: Kohn–Sham equations, aliases: [KS 方程, Kohn–Sham equation] }
+  - { zh: 交换–相关泛函, en: exchange–correlation functional, aliases: [交换相关泛函, exchange-correlation functional] }
+  - { zh: 局域密度近似, en: local density approximation }
+  - { zh: 广义梯度近似, en: generalized gradient approximation, aliases: [GGA] }
+  - { zh: 杂化泛函, en: hybrid functional, aliases: [hybrid functionals] }
 
   # chemistry: physical chemistry (6.3)
   - { zh: 电解质, en: electrolyte }
