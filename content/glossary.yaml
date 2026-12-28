@@ -5450,6 +5450,23 @@ terms:
   - { zh: 简正坐标, en: normal coordinate, aliases: [normal coordinates] }
   - { zh: 振动–电子耦合, en: vibronic coupling, aliases: [Herzberg–Teller 耦合, 电子振动耦合, Herzberg–Teller coupling] }
   - { zh: 垂直跃迁, en: vertical transition }
+  - { zh: 投影态密度, en: projected density of states, aliases: [PDOS] }
+  - { zh: 晶体轨道重叠布居, en: crystal orbital overlap population, aliases: [COOP] }
+  - { zh: Blyholder 模型, en: Blyholder model }
+  - { zh: Newns–Anderson 模型, en: Newns–Anderson model, aliases: [Newns-Anderson model] }
+  - { zh: d 带中心, en: d-band center, aliases: [d-band centre] }
+  - { zh: d 能带理论, en: d-band model, aliases: [d-band theory, d 带模型] }
+  - { zh: 近表面合金, en: near-surface alloy }
+  - { zh: 标度关系, en: scaling relation, aliases: [scaling relations], scope: ["6"] }
+  - { zh: BEP 关系, en: Brønsted–Evans–Polanyi relation, aliases: [BEP relation, Brønsted–Evans–Polanyi 关系] }
+  - { zh: 微观动力学模型, en: microkinetic model, aliases: [微动力学模型, microkinetic modeling] }
+  - { zh: 描述符, en: descriptor, scope: ["6"] }
+  - { zh: Sabatier 分析, en: Sabatier analysis }
+  - { zh: 计算氢电极, en: computational hydrogen electrode, aliases: [CHE] }
+  - { zh: 极限电势, en: limiting potential }
+  - { zh: 氧还原反应, en: oxygen reduction reaction, aliases: [ORR] }
+  - { zh: 析氧反应, en: oxygen evolution reaction, aliases: [OER, 氧析出反应] }
+  - { zh: 广义配位数, en: generalized coordination number }
 
   # chemistry: physical chemistry (6.3)
   - { zh: 电解质, en: electrolyte }
