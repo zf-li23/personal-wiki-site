@@ -5312,7 +5312,7 @@ terms:
   - { zh: Trouton 规则, en: "Trouton's rule" }
   - { zh: 单晶, en: single crystal }
   - { zh: 多晶, en: polycrystal }
-  - { zh: 素晶胞, en: primitive cell, aliases: [简单晶胞, primitive unit cell] }
+  - { zh: 素晶胞, en: primitive cell, aliases: [简单晶胞, primitive unit cell, 原胞] }
   - { zh: 晶面夹角守恒定律, en: law of constancy of interfacial angles }
   - { zh: 向列相, en: nematic phase }
   - { zh: 近晶相, en: smectic phase }
@@ -5467,6 +5467,30 @@ terms:
   - { zh: 氧还原反应, en: oxygen reduction reaction, aliases: [ORR] }
   - { zh: 析氧反应, en: oxygen evolution reaction, aliases: [OER, 氧析出反应] }
   - { zh: 广义配位数, en: generalized coordination number }
+  - { zh: 平移群, en: translation group }
+  - { zh: 分数坐标, en: fractional coordinates }
+  - { zh: 螺旋轴, en: screw axis }
+  - { zh: 滑移面, en: glide plane, scope: ["6.2", "7.6.10"] }
+  - { zh: 晶体学点群, en: crystallographic point group, aliases: [crystallographic point groups] }
+  - { zh: Hermann–Mauguin 符号, en: Hermann–Mauguin notation, aliases: [国际符号, Hermann–Mauguin symbol], scope: ["6", "7.6"] }
+  - { zh: Miller 指数, en: Miller indices, aliases: [密勒指数, Miller index] }
+  - { zh: Miller–Bravais 指数, en: Miller–Bravais indices, aliases: [密勒–布拉维指数, Miller–Bravais index] }
+  - { zh: 表面重构, en: surface reconstruction }
+  - { zh: Wood 标记, en: Wood notation }
+  - { zh: 电子化物, en: electride, aliases: [电子盐, electrides] }
+  - { zh: Bloch 函数, en: Bloch function, aliases: [Bloch sum, Bloch 和] }
+  - { zh: 能带结构, en: band structure }
+  - { zh: 晶体轨道, en: crystal orbital, aliases: [能带轨道, band orbital] }
+  - { zh: 内聚能, en: cohesive energy }
+  - { zh: 刚带近似, en: rigid band approximation }
+  - { zh: 超晶胞, en: supercell }
+  - { zh: Peierls 畸变, en: Peierls distortion, aliases: [Peierls 不稳定性, Peierls instability, 派尔斯畸变] }
+  - { zh: Wigner–Seitz 原胞, en: Wigner–Seitz cell, aliases: [WS 原胞] }
+  - { zh: Fermi 面, en: Fermi surface, aliases: [费米面] }
+  - { zh: 半金属, en: semimetal, scope: ["5", "6"] }
+  - { zh: Dirac 锥, en: Dirac cone, aliases: [狄拉克锥] }
+  - { zh: 间接带隙, en: indirect band gap, aliases: [indirect bandgap] }
+  - { zh: 直接带隙, en: direct band gap, aliases: [direct bandgap] }
 
   # chemistry: physical chemistry (6.3)
   - { zh: 电解质, en: electrolyte }
@@ -5740,7 +5764,7 @@ terms:
   - { zh: Gouy–Chapman 模型, en: Gouy–Chapman model, aliases: [扩散双电层模型] }
   - { zh: Stern 模型, en: Stern model, aliases: [Gouy–Chapman–Stern 模型, GCS 模型] }
   - { zh: 外 Helmholtz 面, en: outer Helmholtz plane, aliases: [OHP, Stern 面] }
-  - { zh: 滑动面, en: slipping plane, aliases: [滑移面, shear plane], scope: ["6"] }
+  - { zh: 滑动面, en: slipping plane, aliases: [滑移面, shear plane], scope: ["6.3", "7.6.6"] }
   - { zh: ζ 电势, en: zeta potential, aliases: [电动电势, ζ potential] }
   - { zh: 电动现象, en: electrokinetic phenomena }
   - { zh: 电泳, en: electrophoresis }
