@@ -320,7 +320,7 @@ $$
 
 2. 箱中粒子受到均匀电场 $\mathcal{F}$ 的作用，$\hat H^{(1)}=-q\mathcal{F}x$。求各能级的一阶修正，并说明为什么必须计算二阶修正才能得到极化效应。
 
-   **答** $E_n^{(1)}=-q\mathcal{F}\langle n\vert x\vert n\rangle=-q\mathcal{F}L/2$，对所有能级相同，只是整体平移能量零点，相当于粒子平均位于箱中心处的势能。态的变形（电荷分布向一侧移动）出现在一阶波函数修正中，混入的是 $\langle k\vert x\vert n\rangle\ne0$ 的态，即奇偶性相反的态（例 3.2.1）。由此引起的能量降低是二阶修正 $E_n^{(2)}=q^2\mathcal{F}^2\sum_{k\ne n}\lvert\langle k\vert x\vert n\rangle\rvert^2/(E_n-E_k)$，正比于 $\mathcal{F}^2$，系数给出极化率。
+   **答** $E_n^{(1)}=-q\mathcal{F}\langle n\vert x\vert n\rangle=-q\mathcal{F}L/2$，对所有能级相同，只是整体平移能量零点，相当于粒子平均位于箱中心处的势能。态的变形（电荷分布向一侧移动）出现在一阶波函数修正中，混入的是 $\langle k\vert x\vert n\rangle\ne0$ 的态，即奇偶性相反的态（例 3.2.1）。由此引起的能量变化（对基态是降低）是二阶修正 $E_n^{(2)}=q^2\mathcal{F}^2\sum_{k\ne n}\lvert\langle k\vert x\vert n\rangle\rvert^2/(E_n-E_k)$，正比于 $\mathcal{F}^2$，系数给出极化率。
 
 3. 用 $Y_1^0\propto\cos\theta$ 与球面调和函数的递推关系 $\cos\theta\,Y_J^M=A_{JM}Y_{J+1}^M+B_{JM}Y_{J-1}^M$，推出刚性转子（具有永久偶极矩 $p_0$ 的线形分子）转动跃迁的选择定则。
 
