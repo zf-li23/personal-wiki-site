@@ -5440,6 +5440,16 @@ terms:
   - { zh: 局域密度近似, en: local density approximation }
   - { zh: 广义梯度近似, en: generalized gradient approximation, aliases: [GGA] }
   - { zh: 杂化泛函, en: hybrid functional, aliases: [hybrid functionals] }
+  - { zh: 总选律, en: gross selection rule }
+  - { zh: 特定选律, en: specific selection rule }
+  - { zh: 转动常量, en: rotational constant, aliases: [转动常数] }
+  - { zh: 离心畸变, en: centrifugal distortion, aliases: [离心畸变常量, centrifugal distortion constant] }
+  - { zh: 非谐性常数, en: anharmonicity constant }
+  - { zh: 电非谐性, en: electrical anharmonicity }
+  - { zh: 机械非谐性, en: mechanical anharmonicity }
+  - { zh: 简正坐标, en: normal coordinate, aliases: [normal coordinates] }
+  - { zh: 振动–电子耦合, en: vibronic coupling, aliases: [Herzberg–Teller 耦合, 电子振动耦合, Herzberg–Teller coupling] }
+  - { zh: 垂直跃迁, en: vertical transition }
 
   # chemistry: physical chemistry (6.3)
   - { zh: 电解质, en: electrolyte }
