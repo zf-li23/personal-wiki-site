@@ -93,7 +93,7 @@ $$
 $$
 and the intensity of the vibronic transition $v \to v'$ is proportional to the square of the overlap of the two vibrational wavefunctions.
 
-**Definition 11.1.2 (Franck–Condon Factor)** The *Franck–Condon factor* of the vibronic transition $v \to v'$ is $\lvert\langle\chi_{v'}\vert\chi_v\rangle\rvert^2$. Its sum over all $v'$ is $1$, so the vibrational structure redistributes, but does not change, the total intensity of an electronic band.
+**Definition 11.1.2 (Franck–Condon Factor)** The **Franck–Condon factor** of the vibronic transition $v \to v'$ is $\lvert\langle\chi_{v'}\vert\chi_v\rangle\rvert^2$. Its sum over all $v'$ is $1$, so the vibrational structure redistributes, but does not change, the total intensity of an electronic band.
 
 This is the quantum form of the **Franck–Condon principle**: the electronic transition is so fast that the nuclei have the same positions and momenta just before and just after it, so the transition is vertical in a potential-energy diagram and leads to the vibrational levels of the upper state that overlap the initial vibrational wavefunction best. The excited state of a π system usually has longer, weaker bonds, its potential minimum is displaced, and the strongest vibronic line is not the $0$–$0$ line.
 
