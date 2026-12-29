@@ -2,7 +2,7 @@
 
 A bilingual (zh / en: each page is written in one language first, then translated) static knowledge base deployed to GitHub Pages.
 **Writing content? Read [CONTENT_GUIDE.md](CONTENT_GUIDE.md) (format spec) and [AUTHORING.md](AUTHORING.md) (writer-agent workflow; dispatch writers as the `wiki-writer` agent).**
-This file is for changing the code.
+This file is for changing the code. Orchestrator sessions: read [HANDOFF.md](HANDOFF.md) first (site status, verify/deploy tooling, pitfalls).
 
 ## Commands
 
